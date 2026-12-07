@@ -1,6 +1,6 @@
 # 🆕 Latest in Biotechnology
 
-> Newest bioRxiv preprints, **2026-11-23 → 2026-11-30**. Refreshed automatically every Monday.
+> Newest bioRxiv preprints, **2026-11-30 → 2026-12-07**. Refreshed automatically every Monday.
 > Preprints are **not peer-reviewed** — read critically.
 
 [← Back to Awesome Biotechnology](README.md)
@@ -9,105 +9,104 @@
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Stress-responsive enhancer RNAs couple chromatin reprogramming to post-transcriptional control of senescence](https://www.biorxiv.org/content/10.64898/2026.03.20.713302v2) | Kuklinkova, R. et al. |
-| 2026-11-27 | [A sequence context-unbiased approach to enable precise inference of mutational processes in cancer.](https://www.biorxiv.org/content/10.64898/2026.11.25.769148v1) | Bierth, F. A.-L. et al. |
-| 2026-11-27 | [Genomic insertion sequence populations of an ancient chemosynthetic symbiont](https://www.biorxiv.org/content/10.64898/2026.11.25.769167v1) | Mathieson, O. L. et al. |
-| 2026-11-27 | [Continued genomic surveillance of Vibrio cholerae O1 isolates from cholera cases in Europe, 2023-2024](https://www.biorxiv.org/content/10.64898/2026.09.18.752729v2) | Njamkepo, E. et al. |
-| 2026-11-27 | [A Comparative Metagenomic Analysis of the Viral Diversity in Faecal Samples from Malnourished and Non-malnourished Children with Gastroenteritis Admitted at Victoria Mxenge Hospital in Durban, KwaZulu-Natal, South Africa](https://www.biorxiv.org/content/10.64898/2026.11.24.768824v1) | Eyong, M. M. et al. |
-| 2026-11-27 | [Genomic conformation reflects epigenetic programming rather than gene expression](https://www.biorxiv.org/content/10.64898/2026.11.26.769172v1) | Edwards, C. A. et al. |
-| 2026-11-27 | [A Framework for Identifying Determinants of Epigenomic State: Decoding Variable CTCF Occupancy and Contact Frequency](https://www.biorxiv.org/content/10.64898/2026.11.25.769053v1) | Yang, Y. et al. |
-| 2026-11-27 | [AHCY inhibition reshapes DNA methylation and transcriptional regulation in colorectal cancer cells](https://www.biorxiv.org/content/10.64898/2026.11.26.769437v1) | Tikkakoski, I. et al. |
+| 2026-12-03 | [Allelic coverage analyses reveal a high proportion and uneven chromosomal distribution of SNPs associated with polymorphic duplications in the oyster Ostrea edulis](https://www.biorxiv.org/content/10.1101/2025.06.24.661118v5) | Colston-Nepali, L. et al. |
+| 2026-12-03 | [A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage](https://www.biorxiv.org/content/10.64898/2026.12.02.770752v1) | Coghlan, A. et al. |
+| 2026-12-03 | [Population-Scale Single-Cell-Guided Reconstruction Reveals Cell-Specific Gene Expression Signatures of Cigarette Smoking](https://www.biorxiv.org/content/10.64898/2026.12.02.770931v1) | Zhang, X. et al. |
+| 2026-12-03 | [Sensitivity of enhancer characterization depends on promoter usage in cellulo and in vivo](https://www.biorxiv.org/content/10.64898/2026.12.02.770724v1) | Selmanovic, D. et al. |
+| 2026-12-03 | [Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models](https://www.biorxiv.org/content/10.64898/2026.11.25.769257v1) | Bousali, M. et al. |
+| 2026-12-02 | [Factors affecting SNP array imputation accuracy in apple (Malus domestica Borkh.)](https://www.biorxiv.org/content/10.64898/2026.11.30.770154v1) | Edge-Garza, D. A. et al. |
+| 2026-12-02 | [CNATrace uncovers hidden karyotypic confounders in cell lines](https://www.biorxiv.org/content/10.64898/2026.12.01.770423v1) | Huang, H. et al. |
+| 2026-12-02 | [Protein dosage decouples MYT1L repression and activation](https://www.biorxiv.org/content/10.64898/2026.12.01.770546v1) | Florian, C. P. et al. |
 
 ## 🛠️ Synthetic Biology
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-26 | [Uncovering mechanisms of cell-free protein synthesis using tailored coarse-grained models](https://www.biorxiv.org/content/10.64898/2026.11.24.768839v1) | Wagner, C. S. et al. |
-| 2026-11-26 | [Engineering dynamic interkingdom communication between synthetic organelles and mammalian systems](https://www.biorxiv.org/content/10.64898/2026.11.25.769173v1) | Kulkarni, S. H. et al. |
-| 2026-11-26 | [Engineering acidophilic non-conventional yeasts as low-pH cell factories for organic acid production](https://www.biorxiv.org/content/10.64898/2026.11.24.768970v1) | Swidah, R. et al. |
-| 2026-11-26 | [Natural and synthetic polyamines as organic counterions for multi-crossover DNA nanostructures](https://www.biorxiv.org/content/10.64898/2026.11.24.768944v1) | Madhanagopal, B. R. et al. |
-| 2026-11-26 | [Learning interpretable rules of protein binding from a trillion interactions](https://www.biorxiv.org/content/10.1101/2025.10.14.682342v3) | Styles, M. J. et al. |
-| 2026-11-25 | [Designing a Saccharomyces cerevisiae Cell Factory for the Overaccumulation of Tyrosol using Rational Design and Genome-Scale Metabolic Modeling Approaches](https://www.biorxiv.org/content/10.64898/2026.11.23.768537v1) | Guillen Gonzalez, A. et al. |
-| 2026-11-25 | [Internet of Genetic Things (IoGT): Programmable Long-Distance Cybergenetic Logic Circuits Integrating IoT, Optogenetics, and Bacterial Gene Expression](https://www.biorxiv.org/content/10.64898/2026.11.23.768527v1) | Paul, A. et al. |
-| 2026-11-25 | [Genetically encoded RNA strand exchange circuits for programmable protein expression and information processing in cells](https://www.biorxiv.org/content/10.1101/2025.09.24.678369v2) | Staubus, A. O. et al. |
+| 2026-12-02 | [Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors](https://www.biorxiv.org/content/10.64898/2026.12.01.768171v1) | Kim, Y. et al. |
+| 2026-12-02 | [Computer-Aided Engineering of the Interaction of a Thermostable Cohesin-Dockerin Pair on the Bacterial Cell Surface](https://www.biorxiv.org/content/10.64898/2026.08.09.743725v2) | Jankovicova, B. et al. |
+| 2026-12-01 | [RhoBAST-ID enables proximity labeling using a genetically encoded light-up aptamer](https://www.biorxiv.org/content/10.64898/2026.11.29.770059v1) | Sathyan, D. et al. |
+| 2026-12-01 | [Programmable Multi-input Transcriptional Logic Via Restoration Of Defective Promoters](https://www.biorxiv.org/content/10.1101/2024.10.20.619289v2) | Ng, B. et al. |
+| 2026-11-30 | [Comparative Transcriptomic Analysis of a Kluyveromyces marxianus Chassis Expressing Heterologous Proteins with Different Expression Efficiencies](https://www.biorxiv.org/content/10.64898/2026.11.26.769105v1) | zhao, w. et al. |
+| 2026-11-30 | [Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor](https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1) | Gao, Z. et al. |
+| 2026-11-30 | [Self-Healing Biohydrogen Production Overcomes Oxygen Sensitivity of Hydrogenase](https://www.biorxiv.org/content/10.64898/2026.11.26.769497v1) | Zhai, Z. et al. |
 
 ## 💻 Bioinformatics
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [EpiState-T for representing epigenetic states across time](https://www.biorxiv.org/content/10.64898/2026.11.12.766055v1) | Choi, J. S. et al. |
-| 2026-11-27 | [Genome-wide Cell-free DNA Fragmentation Profiling at Transcription Start Sites Detects Cancer Without Cancer-Type-Specific Region Selection](https://www.biorxiv.org/content/10.64898/2026.06.22.733692v2) | Pronk, B. et al. |
-| 2026-11-27 | [Nanoscale spatial-omics via contrastive embedding of single-molecule localisation data](https://www.biorxiv.org/content/10.1101/2025.10.07.679170v2) | Shirgill, S. et al. |
-| 2026-11-27 | [Structural Landscape of MHC Complexes through Fold Mining](https://www.biorxiv.org/content/10.64898/2026.11.23.768646v1) | de Lima, G. S. et al. |
-| 2026-11-27 | [ProteoBridge Connects Proteomics Quantification Outputs to Reusable Analysis Workflows](https://www.biorxiv.org/content/10.64898/2026.11.23.768141v1) | Wolski, W. E. et al. |
-| 2026-11-27 | [GinsengMind: An evidence-grounded AI research agent for integrative molecular research in Panax ginseng](https://www.biorxiv.org/content/10.64898/2026.11.22.768453v1) | Tong, Y. et al. |
-| 2026-11-27 | [Measuring and reducing segmentation-driven cell-type labeling errors in imaging spatial transcriptomics](https://www.biorxiv.org/content/10.64898/2026.11.23.768643v1) | Elgart, V. et al. |
-| 2026-11-27 | [Alpha-Interferons and CD40: complementary pathways revealed by mGEDO in distinct transcripto-methylomic profiles of patients with Sjögren's disease](https://www.biorxiv.org/content/10.64898/2026.11.25.768874v3) | Bezier, C. et al. |
+| 2026-12-03 | [Structure-guided sampling with AlphaConformers for multiple protein conformation prediction](https://www.biorxiv.org/content/10.64898/2026.08.18.745512v2) | Daniel, J. L. et al. |
+| 2026-12-03 | [Sequence-clustered active learning acceleratesAlphaFold-based mapping of peptide-bindingepitopes](https://www.biorxiv.org/content/10.64898/2026.04.16.718999v2) | Gaza, J. et al. |
+| 2026-12-03 | [Where Pretrained Models Fall Short: Domain-specific Deep Learning for Mitochondria and Cristae Segmentation in Volume EM](https://www.biorxiv.org/content/10.64898/2026.11.27.769664v1) | Freckmann, L. et al. |
+| 2026-12-03 | [FREDY: A comprehensive pipeline for detecting and characterizing exonization of TE-derived sequences](https://www.biorxiv.org/content/10.1101/2024.04.22.590610v2) | Mercuri, R. L. V. et al. |
+| 2026-12-03 | [STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning](https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2) | Wang, S. et al. |
+| 2026-12-03 | [ScPertComb: A virtual combination therapy model to bridge pharmacogenomic screens and patient single-cell ecosystems](https://www.biorxiv.org/content/10.64898/2026.11.26.769383v1) | Zhou, F. et al. |
+| 2026-12-03 | [Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking](https://www.biorxiv.org/content/10.64898/2026.12.02.770741v1) | CHOUDHURY, S. S. et al. |
+| 2026-12-03 | [Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11](https://www.biorxiv.org/content/10.64898/2026.11.25.769253v1) | Rezakhani, M. et al. |
 
 ## ⚙️ Bioengineering
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [A One-Year In Vivo Study of a Braided Pure Molybdenum Stent: Favorable Biocompatibility and the Critical Challenge of Vascular Biomechanics](https://www.biorxiv.org/content/10.64898/2026.11.22.766907v3) | Zhang, F. et al. |
-| 2026-11-27 | [Scalable direct mapping of signal-transduction dynamics using protein-assembly recorders](https://www.biorxiv.org/content/10.64898/2026.11.25.769157v1) | Song, C. W. et al. |
-| 2026-11-27 | [Transient mRNA-LNP Delivery of the Tardigrade Protein Dsup Protects Airway Epithelium from Bleomycin-Induced Injury](https://www.biorxiv.org/content/10.64898/2026.11.25.769277v1) | Sutton, I. C. et al. |
-| 2026-11-26 | [Breed-Specific Characteristics of Beef Are Partly Retained in Cultivated Meat](https://www.biorxiv.org/content/10.1101/2025.07.24.666483v2) | Nakadozono, C. et al. |
-| 2026-11-26 | [Computational Gait Retraining from a Single Wearable Sensor: Composite Trajectory Feedback and Multiscale Lower-Limb Adaptation](https://www.biorxiv.org/content/10.64898/2026.09.01.748555v2) | Donahue, S. et al. |
-| 2026-11-26 | [Scalable and Synthesizable DNA Library Design via Reinforcement Learning](https://www.biorxiv.org/content/10.64898/2026.07.07.736931v2) | Sussex, S. et al. |
-| 2026-11-26 | [Cyst-like intraluminal hyaluronic acid accumulation inhibits breast epithelial cell invasion via pressure-driven ECM compaction](https://www.biorxiv.org/content/10.64898/2026.11.25.769205v1) | Schutrum, B. E. et al. |
-| 2026-11-26 | [Structural Metrics from Predicted Protein-Ligand Complexes Enable OATP Inhibitor Classification](https://www.biorxiv.org/content/10.64898/2026.11.24.768978v1) | Garland, L. et al. |
+| 2026-12-03 | [Denoising magnetic resonance spectroscopy data using anisotropic diffusion](https://www.biorxiv.org/content/10.64898/2026.12.01.770539v1) | Chaturvedi, S. et al. |
+| 2026-12-03 | [Programmable STEER particles co-deliver Cas9 RNPs and HDR templates for targeted gene knock-in in primary human cells](https://www.biorxiv.org/content/10.64898/2026.12.01.770437v1) | Fu, Y. et al. |
+| 2026-12-03 | [Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks: From In-Silico Benchmarks to In-Vivo Echo-Doppler Data](https://www.biorxiv.org/content/10.64898/2026.12.01.770424v1) | Orera, J. et al. |
+| 2026-12-03 | [Zero-shot methionine removal enables protein expression in compact, tunable polycistronic circuits](https://www.biorxiv.org/content/10.64898/2026.12.01.767726v1) | Dev, I. et al. |
+| 2026-12-02 | [Prussian blue nanoparticle-mediated photothermal therapy defines a thermal dose threshold for durable tumor control with B7-H3 CAR T cells](https://www.biorxiv.org/content/10.64898/2026.11.30.769978v1) | Chin, S. J. et al. |
+| 2026-12-02 | [Modulating Adipose Cells and Tissues via Audible Range of Acoustic Stimulation](https://www.biorxiv.org/content/10.64898/2026.11.29.770077v1) | Kumeta, M. et al. |
+| 2026-12-02 | [Extracellular Matrix Micropatterning for Regulation of Endothelial Cell-Cell Junction Position](https://www.biorxiv.org/content/10.64898/2026.11.28.769883v1) | Solomon, S. et al. |
+| 2026-12-02 | [WolSEP: A modular genetic platform for scalable Wolbachia-based insect population suppression](https://www.biorxiv.org/content/10.64898/2026.11.30.770217v1) | Chen, F. et al. |
 
 ## 🎯 Cancer Biology
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Large pan-cancer cell screen coupled to (phospho-)proteomics underscores high-dose vitamin C as a potent anti-cancer agent](https://www.biorxiv.org/content/10.1101/2023.12.19.572293v2) | Valles Marti, A. et al. |
-| 2026-11-27 | [Multimodal profiling resolves the functional and spatial organization of colorectal cancer liver metastases](https://www.biorxiv.org/content/10.64898/2026.11.18.767576v1) | Picard, M. et al. |
-| 2026-11-27 | [Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers](https://www.biorxiv.org/content/10.64898/2025.12.11.693590v3) | Khozyainova, A. et al. |
-| 2026-11-27 | [A BMP-to-GREM1 cancer-associated fibroblast switch at the colorectal cancer invasive front, revealed by histology-anchored spatial transcriptomics](https://www.biorxiv.org/content/10.64898/2026.11.25.769142v1) | Niwase, S. et al. |
-| 2026-11-27 | [Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1) | Suleimenov, A. et al. |
-| 2026-11-26 | [Dissecting the Tumor Microenvironment at Single-Cell Resolution to Prioritize Candidate Tumor Antigens Across Multiple Cancer Types](https://www.biorxiv.org/content/10.64898/2026.11.24.768856v1) | Tavares, T. V. et al. |
-| 2026-11-26 | [The antitumor peptide CIGB-552 is active in B-cell lymphomas and enhances BTK-targeted therapies](https://www.biorxiv.org/content/10.64898/2026.11.25.769102v1) | Carpio Alvarez, M. et al. |
-| 2026-11-26 | [Combined BRAF and RAS inhibition overcomes acquired resistance in BRAF-mutated colorectal cancer](https://www.biorxiv.org/content/10.64898/2026.11.24.768533v1) | Kryeziu, K. et al. |
+| 2026-12-03 | [IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition](https://www.biorxiv.org/content/10.64898/2026.07.21.739717v2) | Zhao, L. N. et al. |
+| 2026-12-03 | [Exploiting Ion Homeostasis Vulnerabilities in Glioblastoma through Multitarget Pharmacology](https://www.biorxiv.org/content/10.64898/2026.11.16.765581v2) | Sanchez Trivino, C. A. et al. |
+| 2026-12-03 | [A somatic model of IDH-mutant astrocytoma reveals spatially organized tumor states conserved in human disease](https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1) | Shroff, A. et al. |
+| 2026-12-03 | [Computational Discovery and Evaluation of Natural Compounds Targeting Collagen-Modifying Enzymes: A Novel Therapeutic Strategy to Combat Non-Small Cell Lung Cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770422v1) | Koley, S. et al. |
+| 2026-12-03 | [Organ-Specific Melanoma Adaptations Promote Immune Evasion and Reveal Site-Informed Therapeutic Strategies](https://www.biorxiv.org/content/10.64898/2026.12.01.770320v1) | Ibrahim, M. et al. |
+| 2026-12-03 | [High GD2-Expressing Pediatric Tumor Subtypes and Their Surrogate Markers Identified Through Multi-Assay Ganglioside Analysis](https://www.biorxiv.org/content/10.64898/2026.12.02.770773v1) | Paret, C. et al. |
+| 2026-12-03 | [Mitochondrial respiration constrains MYC-driven mammary tumourigenesis](https://www.biorxiv.org/content/10.64898/2026.12.01.770046v1) | Kossifos, M. et al. |
+| 2026-12-03 | [MYC-PPRC1 axis drives ribosome biogenesis and cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770473v1) | Sur, I. et al. |
 
 ## 🛡️ Immunology
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [The IFN-γ Paradox: Mechanistic Modeling Uncouples Cytokine Abundance from Influenza Pathogenesis](https://www.biorxiv.org/content/10.64898/2026.11.23.768736v1) | Jeynes-Smith, C. et al. |
-| 2026-11-27 | [Human hematopoietic development during the first year of life and its remodeling by neonatal Bacillus Calmette-Guerin vaccination](https://www.biorxiv.org/content/10.64898/2026.11.25.768768v1) | Paddockl, L. et al. |
-| 2026-11-27 | [Neutrophil lectin-like oxidized low-density lipoprotein receptor (LOX-1) limits inflammatory injury during bacterial pneumonia.](https://www.biorxiv.org/content/10.64898/2026.11.25.767411v1) | Korkmaz, F. et al. |
-| 2026-11-27 | [Stk11 deficiency promotes tumor CXCL16 secretion and a CXCL16-dependent expansion of Aregpos CXCR6pos Vγ6 γδT17 in lung cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769235v1) | Horrigan, K. J. et al. |
-| 2026-11-27 | [CNS-derived SerpinA3n restricts pathogenesis during WNV encephalitis via suppression of inflammatory protease activity](https://www.biorxiv.org/content/10.64898/2026.11.26.769430v1) | Karuppusamy, V. et al. |
-| 2026-11-27 | [CD33-CAR iNKT cells overcome acute myeloid leukemia heterogeneity by activating CD8+ T cells and enhancing tumor immunogenicity](https://www.biorxiv.org/content/10.64898/2026.11.25.768846v1) | Wang, S. et al. |
-| 2026-11-26 | [Fibronectin binding and non-canonical transcription factor signature distinguishes lung and bone marrow megakaryocytes](https://www.biorxiv.org/content/10.64898/2026.11.23.767589v1) | Leung, G. A. et al. |
-| 2026-11-26 | [Nsg2 deficiency attenuates intestinal inflammation and colitis-associated tumorigenesis through microbiome-dependent metabolic remodeling](https://www.biorxiv.org/content/10.64898/2026.11.23.767945v1) | Kim, G. et al. |
+| 2026-12-03 | [Dual C5aR1 and C5aR2 deficiency uncouples neutrophilic inflammation from antibacterial host defense](https://www.biorxiv.org/content/10.64898/2026.11.19.767710v2) | Walachowski, S. et al. |
+| 2026-12-03 | [Rational design of a multi-antigen ChAdOx2 influenza A virus vaccine: co-expression of two neuraminidase proteins with matrix protein 1 elicits cellular and humoral immunity in mice.](https://www.biorxiv.org/content/10.64898/2026.11.27.769651v1) | Hlavac, M. et al. |
+| 2026-12-03 | [Intrinsic epidermal signaling shapes early psoriasis- and atopic dermatitis-associated inflammatory trajectories in 3D human skin organoids](https://www.biorxiv.org/content/10.64898/2026.12.01.770283v1) | Grudzien, P. et al. |
+| 2026-12-03 | [Witnessing others' suffering is associated with divergent mitochondrial transcriptional programs in human monocytes](https://www.biorxiv.org/content/10.64898/2026.11.23.762555v2) | Lux, B. K. et al. |
+| 2026-12-03 | [Chimeric Antigen Receptors Transmit Piconewton Forces to their Target](https://www.biorxiv.org/content/10.1101/2025.10.22.683904v2) | Mishra, H. J. et al. |
+| 2026-12-02 | [HLA-I immunopeptidome shifts reveal shared antigen-processing responses across human genotypes](https://www.biorxiv.org/content/10.64898/2026.11.30.770401v1) | Asiaee, A. et al. |
+| 2026-12-02 | [Integrated antibody proteomics and B cell receptor sequencing to trace clonal lineages across mucosal and systemic compartments](https://www.biorxiv.org/content/10.64898/2026.11.30.770324v1) | Connelly, K. et al. |
+| 2026-12-02 | [Autoimmune disruption of IFN-γ immunity can underlie tuberculosis.](https://www.biorxiv.org/content/10.64898/2026.11.30.770374v1) | Peel, J. et al. |
 
 ## 🦠 Microbiology
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Fecal virome-enriched fractions are associated with increased biofilm biomass and distinct bacterial responses in biofilm and planktonic communities in an in vitro colon model](https://www.biorxiv.org/content/10.64898/2026.09.20.747267v3) | Mortensen, A. S. et al. |
-| 2026-11-27 | [Giant bacteria in gut microbiomes](https://www.biorxiv.org/content/10.64898/2026.09.30.750856v2) | Lyu, Y. et al. |
-| 2026-11-27 | [Modeling natural HIV-1 infection and immunopathogenesis in a lymphoid organ-chip](https://www.biorxiv.org/content/10.64898/2026.11.27.769475v1) | Rashid, A. et al. |
-| 2026-11-27 | [Retron-Eco9 ADP-ribosylates release factors to disrupt translation during phage infection](https://www.biorxiv.org/content/10.64898/2026.11.25.769155v1) | Beck, C. R. et al. |
-| 2026-11-27 | [Colibactin-induced DNA damage activates cGAS-STING signaling that is amplified by mitochondrial DNA release](https://www.biorxiv.org/content/10.64898/2026.11.25.769242v1) | Xie, S. et al. |
-| 2026-11-27 | [NUP62 acts as T cell activation-dependent switch to regulate post nuclear import steps of HIV-1 replication in primary CD4 T cells](https://www.biorxiv.org/content/10.64898/2026.11.26.768590v1) | Ananth, S. et al. |
-| 2026-11-27 | [From Substrate to Short Chain Fatty Acids: An In Vitro Investigation of Bacterial Dynamics in the Porcine Colon using the Modified Hohenheim Gas Test](https://www.biorxiv.org/content/10.64898/2026.11.26.769249v1) | Klawes, I. et al. |
-| 2026-11-27 | [Maternal periconceptional nutrition is associated with the vaginal microbiome along pregnancy](https://www.biorxiv.org/content/10.64898/2026.11.25.769327v1) | Liu, J. et al. |
+| 2026-12-03 | [Machine learning enables early detection of resistance plasmids from routine MALDI-TOF spectra](https://www.biorxiv.org/content/10.64898/2026.07.12.738056v2) | Sattler, J. et al. |
+| 2026-12-03 | [Forward genetic analysis of anti-trypanosomal nitroaromatic drugs reveals novel genes and pathways of survival](https://www.biorxiv.org/content/10.64898/2026.12.02.770798v1) | Faussete, K. et al. |
+| 2026-12-03 | [A chemical transcriptomic atlas reveals microbiome-derived small molecules as modulators of host stress responses](https://www.biorxiv.org/content/10.64898/2026.12.02.770897v1) | Maier, N. K. et al. |
+| 2026-12-03 | [First evidence of Rickettsia aeschlimannii in exotic Hyalomma rufipes ticks in Denmark](https://www.biorxiv.org/content/10.64898/2026.12.02.770786v1) | Canuti, M. et al. |
+| 2026-12-03 | [An environmental bacterium emerges as an avian pathogen: experimental evidence of Castellaniella ginsengisoli pathogenicity](https://www.biorxiv.org/content/10.64898/2026.12.01.770706v1) | Luo, Y.-C. et al. |
+| 2026-12-03 | [Nucleoid-associated ParC gradients direct pole-specific assembly of a membrane-destined chemotaxis array](https://www.biorxiv.org/content/10.64898/2026.12.02.770788v1) | Panchaud, J. K. et al. |
+| 2026-12-03 | [Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.](https://www.biorxiv.org/content/10.64898/2026.12.02.770517v1) | Abdellati, S. et al. |
+| 2026-12-03 | [Host sensing of microbial nutrient consumption couples epithelial differentiation to type 2 immunity](https://www.biorxiv.org/content/10.64898/2026.12.02.770566v1) | Wu, H. et al. |
 
 ## 🔬 Molecular Biology
 
 | Date | Preprint | First author |
 |:--|:--|:--|
-| 2026-11-27 | [A novel engineered T7 RNA polymerase produces therapeutic mRNA without inflammatory dsRNA byproducts](https://www.biorxiv.org/content/10.64898/2026.11.25.769297v1) | Leylek, R. et al. |
-| 2026-11-26 | [Early Corneal Host-Response Signatures Associate with Disease Severity and Etiology-Related Clinical Outcomes in Fungal Keratitis](https://www.biorxiv.org/content/10.64898/2026.11.23.768774v1) | Ghosh, S. et al. |
-| 2026-11-26 | [H19 isoform switching during neuronal differentiation reveals a distinct pluripotency-associated non-canonical transcript](https://www.biorxiv.org/content/10.64898/2026.11.25.769322v1) | Guzman, N. J. et al. |
-| 2026-11-26 | [Human Precision-Cut Kidney Slices as a Translational Platform for Modelling Fibrotic, Inflammatory, Metabolic and Drug-Induced Kidney Injury](https://www.biorxiv.org/content/10.64898/2026.11.25.768989v1) | Abbate, G. et al. |
-| 2026-11-26 | [Structural basis for m2,2G27 formation and tRNA remodeling by human TRMT1L](https://www.biorxiv.org/content/10.64898/2026.11.24.768959v1) | Li, T. et al. |
-| 2026-11-26 | [High-resolution, high-throughput screening reveals potent target sites for RNAi and Cas13 systems](https://www.biorxiv.org/content/10.1101/2025.11.17.688664v3) | Kong, J. et al. |
-| 2026-11-25 | [Dysregulated SETX activity at R-loops links transcriptional and splicing alterations to compromised neuronal identity in ALS4](https://www.biorxiv.org/content/10.64898/2026.06.30.735532v2) | Giannini, M. et al. |
-| 2026-11-25 | [Comparative transcriptomic validation of candidate geroprotectors in human iPSC-derived neurons](https://www.biorxiv.org/content/10.64898/2026.11.23.768196v1) | MacDonald, E. M. et al. |
+| 2026-12-03 | [Genetic variants affect various properties and functions of miRNA genes](https://www.biorxiv.org/content/10.64898/2026.12.01.770493v1) | Tire, A. et al. |
+| 2026-12-03 | [ZNF638 protects long neural genes from passenger retroelements](https://www.biorxiv.org/content/10.64898/2026.12.01.770484v1) | Ong, A. L. C. et al. |
+| 2026-12-03 | [Ribosomal protein genes reinforce their own transcription through their nascent RNA](https://www.biorxiv.org/content/10.64898/2026.12.01.770449v1) | Sabath, K. et al. |
+| 2026-12-03 | [Functional Redundancy in DNA Interstrand Crosslink Repair Revealed by FAN1-SNM1A Double Knockout Mice](https://www.biorxiv.org/content/10.64898/2026.12.01.770544v1) | Saffran, C. et al. |
+| 2026-12-02 | [Transcription affects Argonaute-mediated DNA interference](https://www.biorxiv.org/content/10.64898/2026.11.30.770146v1) | Godneeva, B. et al. |
+| 2026-12-02 | [Screening development-altering candidate effectors from a plant-parasitic cyst nematode](https://www.biorxiv.org/content/10.64898/2026.11.30.770189v1) | Molloy, B. et al. |
+| 2026-12-02 | [Phosphomimetic substitutions reveal a phosphorylation-sensitive regulatory region in the C-terminal arm of the fijivirus viroplasm protein P9-1](https://www.biorxiv.org/content/10.64898/2026.11.30.769722v1) | Monti, D. et al. |
+| 2026-12-02 | [A class I KNOTTED1-like homeobox gene PgKN1A is a candidate for a gene regulating flowering time in pearl millet](https://www.biorxiv.org/content/10.64898/2026.11.30.770135v1) | Kambara, K. et al. |
 
 ---
-<sub>Source: bioRxiv public API · generated 2026-11-30 13:56 UTC</sub>
+<sub>Source: bioRxiv public API · generated 2026-12-07 13:47 UTC</sub>
